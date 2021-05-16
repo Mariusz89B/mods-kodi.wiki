@@ -1,0 +1,113 @@
+Information about main add-on tasks.
+
+## EPG
+
+🟢 - Indicates that the program has timeshift and is available for download.<br>
+🔵 - Indicates that the program is available for download.<br><br>
+
+## Context menu
+
+### Go to channel
+
+Choose a channel number.
+<br>
+
+### Programme information
+
+*`(Shortcut key [ I ] or [ INFO ])`*
+
+Information from EPG about the selected program.
+<br>
+
+### Extended information
+
+*`(Shortcut key [ I ] or [ INFO ])`*
+
+Extended information from the ExtendedInfo Script plugin for the selected program.
+<br>
+
+### Remind
+
+Enables reminder notifications when the program is about to start. Reminders can be set for a single program or any occurence of that program name.
+<br>
+
+### Record
+
+*`(Shortcut key [ CUSTOM ])`*
+
+Enables recording or downloading of the selected program.
+<br>
+
+### Recordings
+
+Opens the saved recording location.
+<br>
+
+### Channels
+
+Edit the order and visibility of channels.
+<br>
+
+### Lists
+
+*`(Shortcut key [ CUSTOM ])`*
+
+Listings views can be brought up by channel list, now, next, reminders, recordings and search engine.
+<br>
+
+### Options
+
+Addon settings.
+<br>
+
+### Favourites
+
+Play favorite channels from other addons.
+<br>
+
+### Add favorites
+
+Create a list of favorite programs that will be displayed in EPG.
+<br>
+
+### Add channel
+
+Add channel to list in EPG.
+<br>
+
+### Remove added channel
+
+Remove added channel in EPG list.
+<br>
+
+### Remove/Choose stream
+
+Ability to choose streams from favorites or import from different addons.
+<br>
+
+### Exit
+
+Exit the m-TVGuide addon.<br><br>
+
+## Playing content
+
+### Switch stream
+
+*`(Shortcut key [ C ] or [ CONTEXT ])`*
+
+Switch stream by selected priority.
+<br>
+
+### Programme information
+
+*`(Shortcut key [ I ] or [ INFO ])`*
+
+Information from EPG about the selected program.<br><br>
+
+## Getting started
+
+### Information
+
+*`(Context menu - Options - Getting started)`*
+
+Here you will find more information about the m-TVGuide settings.
