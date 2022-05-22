@@ -1,7 +1,20 @@
+![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)
 ## Repository
 
 Our repository with official releases available for download on following link:
-<br>[Download mods-kodi repository](https://github.com/Mariusz89B/mods-kodi/raw/master/repository.mods-kodi/repository.mods-kodi-1.0.1.zip)
+<br>[Click here to download mods-kodi repository](https://github.com/Mariusz89B/mods-kodi/raw/master/repository.mods-kodi/repository.mods-kodi-1.0.2.zip)
+
+## Installation
+To install the repository, you must manually download and install the repository addon.
+
+Download repository in the URL link above.
+
+1. Copy the downloaded file to an USB drive and connect it to your Kodi device
+2. Goto your Addons screen in Kodi
+3. Select "Install from Zip" and select the repository.mods-kodi-1.0.2.zip file you downloaded
+4. The repository is now installed and you can install m-TVGuide addon available in Video add-ons category.
+
+Launch m-TVGuide and use the built-in configurator to setup your guide.
 
 ## Features
 
@@ -26,4 +39,4 @@ m-TVGuide grew among the public being one of the most popular television guides 
 
 ![](https://i.imgur.com/ipTGRvj.jpg)
 
-Copyright mods-kodi.pl © 2013 - 2021
+Copyright m-TVGuide © 2013 - 2022
