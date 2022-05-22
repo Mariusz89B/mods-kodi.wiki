@@ -1,3 +1,5 @@
+![](http://mods-kodi.pl/users/71021107/grafiki/m-tvguide_logo_small_moras86.png)
+
 Information about all settings in m-TVGuide. The code in brackets is either the internal setting name or the action that is performed. The instruction inside parentheses explain the preformed action of the setting.
 
 ## Getting started
@@ -73,6 +75,21 @@ If location is `[Url path]` this setting must contain a valid URL for the add-on
 If location is `[File path]` this setting must contain a valid path for the add-on to function.
 <br>
 
+### Replace country code `[pattern]`
+
+Select to replace country code pattern to match M3U playlist channels with EPG channel id or display-names.
+<br>
+
+### Append fixed country code `[append_country_code]`
+
+Append a country code for all channels, this will add a fixed string to the end of the channel name.
+<br>
+
+### Add User-Agent `[user_agent]`
+
+Add a User-Agent request header to change the default network peer identifier to eg. redirect a stream.
+<br>
+
 ### Stop playback while switching stream `[playlist_stop_when_starting]`
 
 *`(Enabled, Disabled)`*
@@ -95,9 +112,16 @@ Select priority of playback service with 0 being the lowest and 11 the highest *
 
 *`(Url, File)`*
 
-Select where to find the XMLTV resource. The options are: `[File path]` - A path to an XMLTV file whether it be on the device or the local network, `[Url path]` - A URL specifying the location of the XMLTV file.<br><br>
+Select where to find the XMLTV resource. The options are: `[File path]` - A path to an XMLTV file whether it be on the device or the local network, `[Url path]` - A URL specifying the location of the XMLTV file.<br>
 
-## EPG
+### Select EPG`[countryChannels]`
+
+*`(Select)`*
+
+Provide EPG and select basemap region categories.
+<br><br>
+
+## Program guide settings
 
 ### Automatically assign streams `[AutoUpdateCid]`
 
@@ -120,6 +144,32 @@ Show only assigned streams in the EPG list.
 If there are any changes to EPG on the server it will automatically be loaded into the add-on, else EPG will be renewed when generated days have been terminated.
 <br>
 
+### EPG update interval `[epg_interval]`
+
+How often the add-on will try to update the xmltv EPG file.
+<br>
+
+### Enable detection of alternative channel names `[epg_display_name]`
+
+*`(Enabled, Disabled)`*
+
+If enabled channels from basemap are matched with both 'channel id' and 'display name' tag in EPG, as default only 'channel id' tag is used. Needs reloading of EPG to add 'display names' to database, might vastly increase startup loading time.
+<br>
+
+### Enable only channels in pre-defined groups `[show_group_channels]`
+
+*`(Enabled, Disabled)`*
+
+If enabled only channels in pre-defined groups are displayed in the EPG list, might reduce loading time.
+<br>
+
+### Enable tvg-id matching `[tvg_id]`
+
+*`(Enabled, Disabled)`*
+
+Add-on matches tvg-id channel names.
+<br>
+
 ### Use fast EPG parser `[useCustomParser]`
 
 *`(Enabled, Disabled)`*
@@ -128,6 +178,8 @@ More extended information is being ruled out for faster loading times.
 <br>
 
 ### Refresh EPG table periodically `[refresh_streams]`
+
+*`(Enabled, Disabled)`*
 
 Refresh the time table periodically to actual program.
 <br>
@@ -142,18 +194,28 @@ If enabled program logos will be displayed instead of channel names.
 ### Show program thumbnail `[show_program_logo]`
 
 *`(Enabled, Disabled)`*
-If enabled it will display program thumbnails instead of add-on logo.<br><br>
+
+If enabled it will display program thumbnails instead of add-on logo.<br>
+
+### Search for channel logos in `[xmltv_logo_folder]`
+
+Select a valid folder path with channel logos, if EPG logos are missing logos from the selected folder will be shown.
+
+_Logo filename must match the channel title and be formatted with low dash spaces and lowercase characters. Supported filetypes are .png only._<br>
+<br>_eg._
+<br><br>
+Channel name<br>
+`TVP 1 PL`<br><br>
+Logo filename<br>
+`tvp_1_pl.png`
+<br><br>
 
 ## File
 
 ### XMLTV file `[xmltv_file]`
 
 If location is `[File Path]` this setting should contain a valid path.
-<br>
-
-### Search for channel logos in `[xmltv_logo_folder]`
-
-Select a valid path with channel logos, if logos are missing.<br><br>
+<br><br>
 
 ## Url
 
@@ -172,12 +234,7 @@ If location is `[Url Path]` this setting should contain a valid URL.
 If location is `[Url Path]` this setting should contain a valid URL.
 <br>
 
-### Select EPG`[showforeignChannels]`
-
-*`(Select)`*
-
-Provide EPG and select basemap region categories.
-<br>
+##
 
 ### Adult channels `[showAdultChannels]`
 
@@ -192,6 +249,20 @@ Show adult content.
 
 Show video on demand content.
 <br>
+
+##
+
+### Auto timezone `[auto_time_zone]`
+
+*`(Enabled, Disabled)`*
+
+Automatically adjusts timezone to value provided in EPG file.
+
+### Adjust to local timezone `[adjust_local_time]`
+
+*`(Enabled, Disabled)`*
+
+Adjust parsed EPG date to local timezone.
 
 ### Timezone UTC `[time_zone]`
 
@@ -238,11 +309,18 @@ Start playing selected channel by number.
 Adjust timebar offset.
 <br>
 
-### Show service notification `[notifications_enabled]`
+### Show service notification `[service_notifications_enabled]`
 
 *`(Enabled, Disabled)`*
 
-Recieve important system notifications.<br><br>
+Recieve important system notifications.
+<br>
+
+### Show programme notification `[program_notifications_enabled]`
+
+*`(Enabled, Disabled)`*
+
+Recieve notifications regarding scheduled programs.<br><br>
 
 ## Sleep timer
 
@@ -439,11 +517,6 @@ Select size of displayed current time.<br><br>
 
 ## Database
 
-### Upload kodi log `[RunScript($CWD/logUploader.py, primary)]`
-
-Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
-<br>
-
 ### Clear all reminders... `[RunScript($CWD/notification.py)]`
 
 Clears all program reminders.
@@ -454,6 +527,8 @@ Clears all program reminders.
 Clears all program recordings.
 <br>
 
+## Backup
+
 ### Export setings `[RunScript($CWD/settingsImportExport.py, Export)]`
 
 Export and create backup for add-on settings.
@@ -462,6 +537,13 @@ Export and create backup for add-on settings.
 ### Import setings `[RunScript($CWD/settingsImportExport.py, Import)]`
 
 Import backuped add-on settings.
+<br>
+
+## System management
+
+### Increase database write performance `[pragma_mode]`
+
+If enabled database Write-Ahead Logging (WAL) will be used to increase write performance. Be aware that it reduces the data consistency guarantees in case of hardware failure.
 <br>
 
 ### Delete custom streams `[RunScript($CWD/cleardb.py, clearCustom)]`
@@ -666,6 +748,10 @@ Select desire add-on skin to change the appearance.
 Install font pack for selected add-on skin.
 <br>
 
+### Restore fonts `[RunScript($CWD/skins.py, RestoreFont)]`
+
+Restore current Kodi skin Font.xml file to it's original state and deletes all add-on skin fonts modifications. To manually restore fonts navigate to your Kodi skin resolution folder and rename the Font_backup.xml file.<br>
+
 ### Delete all skins `[RunScript($CWD/skins.py, DeleteSkins)]`
 
 Delete all installed add-on skins.<br><br>
@@ -680,6 +766,17 @@ Select a colour for different category.
 ### Default colours `[color]`
 
 Select a colour for default, focus, schedule and recording highlight.<br><br>
+
+## Debugging
+
+### Upload kodi log `[RunScript($CWD/logUploader.py, primary)]`
+
+Uploads your kodi.log file and returns an url you can post to seek help with an add-on issue. Be aware that this log file may contain sensitive information about your system.
+<br>
+
+### Enable debugging mode `[debug]`
+
+If enabled debugging mode will be turned on and a Debug menu will be visible in add-on context options.
 
 ## Update
 
